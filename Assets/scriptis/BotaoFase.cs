@@ -1,12 +1,10 @@
+using System.Collections;
 using UnityEngine;
+using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-/// <summary>
-/// Coloque este script em CADA bot\u00e3o de fase do menu (um componente por bot\u00e3o).
-/// Ele verifica automaticamente se a fase j\u00e1 foi desbloqueada e, se n\u00e3o,
-/// desativa o bot\u00e3o e mostra um \u00edcone de cadeado (opcional).
-/// </summary>
+
 [RequireComponent(typeof(Button))]
 public class BotaoFase : MonoBehaviour
 {
