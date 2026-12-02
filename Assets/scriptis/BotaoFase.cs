@@ -45,6 +45,6 @@ public class BotaoFase : MonoBehaviour
             return;
         }
 
-        SceneManager.LoadScene(nomeDaCena);
+        TelaCarregamento.Carregar(nomeDaCena);
     }
 }
