@@ -19,11 +19,7 @@ um jogo casual simples onde voce deve levar uma bola ate o final da fase
 
 ## Como abrir o projeto
 
-1. Instale a versão correta da Unity.
-2. Clone o repositório.
-3. Abra a pasta pelo Unity Hub.
-4. Aguarde a importação dos arquivos.
-5. Abra a cena principal.
+https://sk4linskidaniel.itch.io/jcc
 
 ## Cena principal
 
