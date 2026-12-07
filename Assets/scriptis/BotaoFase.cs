@@ -23,6 +23,16 @@ public class BotaoFase : MonoBehaviour
     {
         botao = GetComponent<Button>();
         AtualizarEstadoDoBotao();
+        MostrarEstrelas();
+    }
+
+    // Mostra as estrelas conquistadas nesta fase (so aparece depois de completar)
+    void MostrarEstrelas()
+    {
+        int estrelas = ProgressoFases.EstrelasDaFase(numeroFase);
+        if (estrelas <= 0) return;
+
+        EstrelasUI.CriarLinha(transform, estrelas, 56f, new Vector2(1f, 0.5f), new Vector2(-130f, 0f));
     }
 
     void AtualizarEstadoDoBotao()
